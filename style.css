@@ -1,0 +1,225 @@
+
+/* General styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Main two-column layout */
+.container {
+    max-width: 950px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    align-items: start;
+}
+
+.left-column,
+.right-column {
+    border: 2px solid #cccccc;
+    padding: 8px;
+    background-color: #f0f3f9;
+}
+
+/* Header */
+header {
+    background-color: #203e60;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    margin: 0 0 12px;
+    font-size: 28px;
+}
+
+header p {
+    font-size: 14px;
+}
+
+/* Navigation */
+nav {
+    background-color: #203e60;
+    text-align: center;
+    padding: 15px 5px 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Sections */
+section {
+    background-color: white;
+    margin: 16px 8px;
+    padding: 15px;
+    border: 1px solid #d5dce5;
+    border-radius: 7px;
+}
+
+h2 {
+    color: #203e60;
+    font-size: 21px;
+    margin-top: 3px;
+}
+
+h3 {
+    color: #203e60;
+    font-size: 16px;
+}
+
+p {
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+/* About section */
+.about img {
+    display: block;
+    border-radius: 50%;
+    margin: 18px 0;
+}
+
+/* Education table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+th {
+    background-color: #203e60;
+    color: white;
+    text-align: left;
+}
+
+th, td {
+    border: 1px solid #cccccc;
+    padding: 10px 8px;
+}
+
+/* Interests */
+.interests ul,
+.interests ol {
+    padding-left: 22px;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+/* Contact form */
+.contact form {
+    margin-top: 20px;
+}
+
+.contact label {
+    display: inline-block;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.contact input[type="text"],
+.contact input[type="email"],
+.contact input[type="tel"],
+.contact select,
+.contact textarea {
+    width: 100%;
+    padding: 7px;
+    border: 1px solid #aaaaaa;
+    border-radius: 4px;
+    font-size: 14px;
+    margin-top: 3px;
+}
+
+.contact input[type="radio"],
+.contact input[type="checkbox"] {
+    margin-right: 4px;
+}
+
+.contact fieldset,
+.interest {
+    border: 1px solid #aaaaaa;
+    padding: 10px;
+}
+
+.contact legend {
+    font-size: 14px;
+}
+
+.contact .gender label,
+.contact .interest label {
+    display: inline;
+    margin-right: 3px;
+}
+
+/* Message box */
+.contact .message {
+    margin-top: 18px;
+}
+
+.contact textarea {
+    height: 65px;
+    resize: vertical;
+    margin-top: 12px;
+}
+
+/* Send button */
+.send {
+    margin-top: 15px;
+}
+
+.send button {
+    background-color: #203e60;
+    color: white;
+    border: none;
+    padding: 9px 22px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.send button:hover {
+    background-color: #31577e;
+}
+
+/* Footer */
+footer {
+    background-color: #dce5f7;
+    text-align: center;
+    padding: 15px 5px;
+    margin-top: 30px;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+/* Responsive layout */
+@media (max-width: 700px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    body {
+        padding: 10px;
+    }
+
+    nav a {
+        margin: 0 6px;
+    }
+}
